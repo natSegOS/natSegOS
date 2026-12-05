@@ -1,7 +1,7 @@
 # Hi, I'm Nathan 👋
-I am an electrical engineering student interested in embedded systems, controls, and complex system simulation. I enjoy working at the intersection of hwardware and software, especially on projects involving sensors, real-time systems, and multi-agent coordination.
+I am an electrical engineering student interested in embedded systems, controls, and complex system simulation. I enjoy working at the intersection of hardware and software, especially on projects involving sensors, real-time systems, and multi-agent coordination.
 
-I recently completed NASA's L'SPACE Mission Concept Academy, where I worked on systems engineering, requirements, and mission concept development in a multidisciplinary team.
+In fall 2025 I completed NASA's L'SPACE Mission Concept Academy, where I worked on systems engineering, requirements, and mission concept development in a multidisciplinary team.
 
 ## 🔧 Current Focus
 - Embedded firmware development (ESP32, C/C++)
@@ -12,6 +12,8 @@ I recently completed NASA's L'SPACE Mission Concept Academy, where I worked on s
 ## 📌 Featured Projects
 *(Pinned below)*
 
+- **[BASE balloon payload firmware](https://github.com/sps-coc/BASE)** - Teensy flight-control firmware for my physics club's balloon payload; I did wiring, soldering and firmware restructuring
+- **[VORTEX](https://github.com/sps-coc/VORTEX)** - Black hole visualization built with the physics club ([live](https://spsvortex.vercel.app/)); I led development
 - **ESP32 Tap-to-MIDI** - Plays a musical note on a MIDI based on tap timing
 - **Digit Classifier (PyTorch MLP)** - PyTorch handwritten digit classification using scikit-learn digits dataset
 
